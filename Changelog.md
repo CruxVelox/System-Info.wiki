@@ -7,3 +7,4 @@
 * Added `File` option in menubar
 * Added `Exit` option in `File`
 * Added `Export` option in `File`
+* Finished testing in Linux Mint
