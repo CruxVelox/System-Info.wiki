@@ -1,6 +1,6 @@
 # Welcome to the System-Info wiki!
 
-## Version 0.1 
+## Version 0.1 alpha
 * First Release on GitHub
 * Re-visioned `Export` feature
 * Added menu bar
@@ -10,7 +10,7 @@
 * Finished testing in Linux Mint
 * Added notification that informs you when it finished exporting
 
-## Version 0.2
+## Version 0.2 alpha
 * Added `Edit` option in menubar
 * Added `Copy All` option in `Edit` (experimental, might be also in `File` menubar option)
 * Added experimental function `Copy All` (that copies everything, might not work correctly)
